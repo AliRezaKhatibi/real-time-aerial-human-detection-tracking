@@ -45,7 +45,8 @@
 ---
 ## 🎥 Real-Time Tracking Demo
 
-| YOLO26s + ByteTrack | RT-DETR-R18 + ByteTrack |
+Tracking demonstration (RT-DETR-R18 + ByteTrack):
+
 ![Detection and Tracking Demo](assets/videos/RT-deter-R18.gif)
 
 
